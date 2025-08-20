@@ -3,7 +3,6 @@
 
 generator client {
   provider = "prisma-client-js"
-  output   = "../generated/prisma"
 }
 
 datasource db {
@@ -15,4 +14,16 @@ model RocketTeamMember {
   id String @id
   name String
   function String
+}
+
+model Notification {
+  id String @id
+  recipientId String
+  content String
+  category String
+  readAt DateTime?
+  canceledAt DateTime?
+  createdAt DateTime @default(now())
+
+  @@index([recipientId])
 }

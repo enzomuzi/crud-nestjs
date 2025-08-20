@@ -1,4 +1,4 @@
-import { PrismaService } from 'src/database/prisma.service';
+import { PrismaService } from 'src/infra/database/prisma/prisma.service';
 import { RocketMembersRepository } from '../rocket-members-repository';
 import { randomUUID } from 'node:crypto';
 import { Injectable } from '@nestjs/common';
